@@ -29,8 +29,14 @@ public class Ingredient extends AbstractEntity {
     }
 
     public void subtractStock(BigDecimal amount) {
-        if (amount == null || amount.signum() < 0 || quantity.compareTo(amount) < 0)
+        if (amount == null || amount.signum() <= 0) {
+            throw new ValidationException("Количество для списания должно быть больше нуля.");
+        }
+
+        if (quantity.compareTo(amount) < 0) {
             throw new ValidationException("Недостаточно ингредиента на складе: " + name);
+        }
+
         quantity = quantity.subtract(amount);
     }
 
