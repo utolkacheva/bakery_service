@@ -1,6 +1,11 @@
 package ru.vsu.cs.tolkacheva_u_a.task1.core;
 
-import ru.vsu.cs.tolkacheva_u_a.task1.entity.*;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Ingredient;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Order;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.OrderStatus;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Product;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.ProductionBatch;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Recipe;
 import ru.vsu.cs.tolkacheva_u_a.task1.ex.EntityNotFoundException;
 import ru.vsu.cs.tolkacheva_u_a.task1.ex.ValidationException;
 import ru.vsu.cs.tolkacheva_u_a.task1.repository.Repository;
