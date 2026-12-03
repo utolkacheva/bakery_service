@@ -4,6 +4,7 @@ import ru.vsu.cs.tolkacheva_u_a.task1.util.StringUtils;
 import ru.vsu.cs.tolkacheva_u_a.task1.ex.ValidationException;
 
 import java.math.BigDecimal;
+import java.util.UUID;
 
 public class Product extends AbstractEntity {
     private final String name;
@@ -11,9 +12,21 @@ public class Product extends AbstractEntity {
     private final BigDecimal price;
 
     public Product(String name, String category, BigDecimal price) {
-        if (StringUtils.isNullOrBlank(name)) throw new ValidationException("Название изделия не может быть пустым.");
-        if (StringUtils.isNullOrBlank(category)) throw new ValidationException("Категория не может быть пустой.");
-        if (price == null || price.signum() <= 0) throw new ValidationException("Цена должна быть больше нуля.");
+        this(UUID.randomUUID(), name, category, price);
+    }
+
+    public Product(UUID id, String name, String category, BigDecimal price) {
+        super(id);
+
+        if (StringUtils.isNullOrBlank(name))
+            throw new ValidationException("Название изделия не может быть пустым.");
+
+        if (StringUtils.isNullOrBlank(category))
+            throw new ValidationException("Категория не может быть пустой.");
+
+        if (price == null || price.signum() <= 0)
+            throw new ValidationException("Цена должна быть больше нуля.");
+
         this.name = name.trim();
         this.category = category.trim();
         this.price = price;
@@ -25,6 +38,7 @@ public class Product extends AbstractEntity {
 
     @Override
     public String toString() {
-        return String.format("%s | %s | %s руб. | ID: %s", name, category, price.toPlainString(), getId());
+        return String.format("%s | %s | %s руб. | ID: %s",
+                name, category, price.toPlainString(), getId());
     }
 }
