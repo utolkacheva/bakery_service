@@ -75,11 +75,21 @@ public class BakeryCore {
 
     public Recipe addRecipe(UUID productId, Map<UUID, BigDecimal> amounts) {
         getProduct(productId);
-        for (UUID ingredientId : amounts.keySet()) getIngredient(ingredientId);
-        boolean alreadyExists = recipes.findAll().stream().anyMatch(r -> r.getProductId().equals(productId));
-        if (alreadyExists) throw new ValidationException("Для этого изделия рецепт уже существует.");
+
+        for (UUID ingredientId : amounts.keySet()) {
+            getIngredient(ingredientId);
+        }
+
+        boolean alreadyExists = recipes.findAll().stream()
+                .anyMatch(recipe -> recipe.getProductId().equals(productId));
+
+        if (alreadyExists) {
+            throw new ValidationException("Для этого изделия рецепт уже существует.");
+        }
+
         Recipe recipe = new Recipe(productId, amounts);
         recipes.save(recipe);
+
         return recipe;
     }
 
