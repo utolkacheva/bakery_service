@@ -87,9 +87,7 @@ public class ConsoleUI {
             }
         }
 
-        System.out.println(
-                "Работа приложения завершена. Данные хранились только в памяти."
-        );
+        System.out.println("Работа приложения завершена.");
     }
 
     private void printMenu() {
