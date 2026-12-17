@@ -4,5 +4,6 @@
     <nav>
         <a href="<c:url value='/products'/>">Каталог изделий</a>
         <a href="<c:url value='/ingredients'/>">Склад ингредиентов</a>
+        <a href="<c:url value='/recipes'/>">Рецепты</a>
     </nav>
 </header>
