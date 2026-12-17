@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: bakery-postgres
+    environment:
+      POSTGRES_DB: bakery_db
+      POSTGRES_USER: bakery_user
+      POSTGRES_PASSWORD: bakery_password
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - bakery_data:/var/lib/postgresql/data
+
+volumes:
+  bakery_data:

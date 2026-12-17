@@ -1,14 +1,25 @@
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
 import ru.vsu.cs.tolkacheva_u_a.task1.core.BakeryCore;
-import ru.vsu.cs.tolkacheva_u_a.task1.entity.*;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Ingredient;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Order;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.OrderStatus;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.Product;
+import ru.vsu.cs.tolkacheva_u_a.task1.entity.ProductionBatch;
 import ru.vsu.cs.tolkacheva_u_a.task1.ex.ValidationException;
-import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.*;
+import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.InMemoryIngredientRepository;
+import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.InMemoryOrderRepository;
+import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.InMemoryProductRepository;
+import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.InMemoryProductionBatchRepository;
+import ru.vsu.cs.tolkacheva_u_a.task1.repository.impl.InMemoryRecipeRepository;
 
 import java.math.BigDecimal;
 import java.util.Map;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class BakeryCoreTest {
     private BakeryCore core;
