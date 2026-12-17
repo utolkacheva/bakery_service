@@ -295,3 +295,20 @@ main {
     flex-wrap: wrap;
     gap: 8px;
 }
+
+.error-page {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.error-code {
+    font-size: 88px;
+    font-weight: bold;
+    color: #79543b;
+    margin-bottom: 20px;
+}
+
+.error-page p {
+    color: #806d5d;
+    margin-bottom: 30px;
+}

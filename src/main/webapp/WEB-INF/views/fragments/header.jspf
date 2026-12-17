@@ -6,5 +6,6 @@
         <a href="<c:url value='/ingredients'/>">Склад ингредиентов</a>
         <a href="<c:url value='/recipes'/>">Рецепты</a>
         <a href="<c:url value='/orders'/>">Заказы</a>
+        <a href="<c:url value='/batches'/>">Производственные партии</a>
     </nav>
 </header>
