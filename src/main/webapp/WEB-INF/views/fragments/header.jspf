@@ -1,0 +1,8 @@
+<%@ page pageEncoding="UTF-8" %>
+<header>
+    <h1>Bakery Service</h1>
+    <nav>
+        <a href="<c:url value='/products'/>">Каталог изделий</a>
+        <a href="<c:url value='/ingredients'/>">Склад ингредиентов</a>
+    </nav>
+</header>

@@ -10,12 +10,7 @@
 </head>
 <body>
 
-<header>
-    <h1>Bakery Service</h1>
-    <nav>
-        <a href="<c:url value='/products'/>">Каталог</a>
-    </nav>
-</header>
+<%@ include file="/WEB-INF/views/fragments/header.jspf" %>
 
 <main>
     <h2>Добавление изделия</h2>

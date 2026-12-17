@@ -155,3 +155,71 @@ label {
 .search-form .secondary {
     white-space: nowrap;
 }
+
+body {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+header {
+    padding: 32px 20px;
+}
+
+header h1 {
+    font-size: 23px;
+    margin-bottom: 36px;
+}
+
+nav {
+    flex-direction: column;
+    gap: 8px;
+}
+
+nav a {
+    padding: 12px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: #795b47;
+}
+
+main {
+    max-width: none;
+    min-width: 0;
+    margin: 32px;
+    align-self: start;
+    overflow-x: auto;
+}
+
+.restock-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.restock-form input {
+    width: 130px;
+}
+
+@media (max-width: 800px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin: 16px;
+        padding: 20px;
+    }
+
+    .page-heading,
+    .search-form {
+        flex-wrap: wrap;
+    }
+}
