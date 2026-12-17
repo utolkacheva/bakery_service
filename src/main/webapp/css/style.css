@@ -1,0 +1,314 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f5ef;
+    color: #382b24;
+}
+
+header {
+    padding: 22px 40px;
+    background: #654532;
+    color: white;
+}
+
+header h1 {
+    margin: 0 0 16px;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1150px;
+    margin: 32px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.page-heading h2 {
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #e8dfd5;
+    text-align: left;
+}
+
+th {
+    background: #efe7db;
+}
+
+button, .button, .secondary {
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button, .button {
+    background: #79543b;
+    color: white;
+}
+
+button:hover, .button:hover {
+    background: #5e402d;
+}
+
+.danger {
+    background: #ae4c43;
+}
+
+.danger:hover {
+    background: #923b34;
+}
+
+.secondary {
+    background: #eee7de;
+    color: #382b24;
+}
+
+.editor {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 480px;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5c9bc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.error {
+    padding: 14px;
+    background: #fce8e6;
+    color: #992f28;
+    border-radius: 6px;
+}
+
+.empty {
+    padding: 20px;
+    background: #f8f5ef;
+    border-radius: 6px;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.search-form input {
+    max-width: 420px;
+}
+
+.search-form button,
+.search-form .secondary {
+    white-space: nowrap;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+header {
+    padding: 32px 20px;
+}
+
+header h1 {
+    font-size: 23px;
+    margin-bottom: 36px;
+}
+
+nav {
+    flex-direction: column;
+    gap: 8px;
+}
+
+nav a {
+    padding: 12px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: #795b47;
+}
+
+main {
+    max-width: none;
+    min-width: 0;
+    margin: 32px;
+    align-self: start;
+    overflow-x: auto;
+}
+
+.restock-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.restock-form input {
+    width: 130px;
+}
+
+@media (max-width: 800px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin: 16px;
+        padding: 20px;
+    }
+
+    .page-heading,
+    .search-form {
+        flex-wrap: wrap;
+    }
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.recipe-card {
+    padding: 22px;
+    background: #fffaf3;
+    border: 1px solid #e8dfd5;
+    border-radius: 10px;
+}
+
+.recipe-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.recipe-caption {
+    margin: 0 0 16px;
+    color: #806d5d;
+    font-size: 14px;
+}
+
+.recipe-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e8dfd5;
+}
+
+.recipe-row:last-child {
+    border-bottom: none;
+}
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-new {
+    background: #faedce;
+    color: #916b20;
+}
+
+.status-ready {
+    background: #e0eee0;
+    color: #397344;
+}
+
+.status-cancelled {
+    background: #f7e1df;
+    color: #a33e36;
+}
+
+.order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.error-page {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.error-code {
+    font-size: 88px;
+    font-weight: bold;
+    color: #79543b;
+    margin-bottom: 20px;
+}
+
+.error-page p {
+    color: #806d5d;
+    margin-bottom: 30px;
+}
