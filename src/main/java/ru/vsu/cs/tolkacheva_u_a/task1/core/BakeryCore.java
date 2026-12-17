@@ -10,6 +10,7 @@ import ru.vsu.cs.tolkacheva_u_a.task1.ex.EntityNotFoundException;
 import ru.vsu.cs.tolkacheva_u_a.task1.ex.ValidationException;
 import ru.vsu.cs.tolkacheva_u_a.task1.repository.Repository;
 import ru.vsu.cs.tolkacheva_u_a.task1.transaction.TransactionManager;
+import java.util.Locale;
 
 import java.math.BigDecimal;
 import java.util.LinkedHashMap;
@@ -84,6 +85,20 @@ public class BakeryCore {
                 .orElseThrow(() -> new EntityNotFoundException(
                         "Изделие не найдено: " + id
                 ));
+    }
+
+    public List<Product> searchProducts(String query) {
+        if (query == null || query.isBlank()) {
+            return getProducts();
+        }
+
+        String search = query.trim().toLowerCase(Locale.ROOT);
+
+        return getProducts().stream()
+                .filter(product ->
+                        product.getName().toLowerCase(Locale.ROOT).contains(search)
+                                || product.getCategory().toLowerCase(Locale.ROOT).contains(search))
+                .toList();
     }
 
     public void deleteProduct(UUID id) {

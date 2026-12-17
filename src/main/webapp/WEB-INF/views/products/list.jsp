@@ -28,10 +28,22 @@
     <c:if test="${not empty error}">
         <p class="error"><c:out value="${error}"/></p>
     </c:if>
+    <form class="search-form" method="get"
+          action="<c:url value='/products'/>">
 
+        <input type="search" name="query"
+               placeholder="Поиск по названию или категории"
+               value="<c:out value='${query}'/>">
+
+        <button type="submit">Найти</button>
+
+        <a class="secondary" href="<c:url value='/products'/>">
+            Сбросить
+        </a>
+    </form>
     <c:choose>
         <c:when test="${empty products}">
-            <p class="empty">Каталог пока пуст.</p>
+            <p class="empty">Изделия не найдены.</p>
         </c:when>
 
         <c:otherwise>

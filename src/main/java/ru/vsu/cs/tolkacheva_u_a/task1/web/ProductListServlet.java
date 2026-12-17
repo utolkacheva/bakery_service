@@ -15,7 +15,10 @@ public class ProductListServlet extends BaseServlet {
                          HttpServletResponse response)
             throws ServletException, IOException {
 
-        request.setAttribute("products", core().getProducts());
+        String query = request.getParameter("query");
+
+        request.setAttribute("query", query);
+        request.setAttribute("products", core().searchProducts(query));
 
         forward(request, response, "products/list");
     }

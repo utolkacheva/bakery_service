@@ -139,3 +139,19 @@ label {
     background: #f8f5ef;
     border-radius: 6px;
 }
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.search-form input {
+    max-width: 420px;
+}
+
+.search-form button,
+.search-form .secondary {
+    white-space: nowrap;
+}
