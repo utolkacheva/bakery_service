@@ -259,3 +259,39 @@ main {
 .recipe-row:last-child {
     border-bottom: none;
 }
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-new {
+    background: #faedce;
+    color: #916b20;
+}
+
+.status-ready {
+    background: #e0eee0;
+    color: #397344;
+}
+
+.status-cancelled {
+    background: #f7e1df;
+    color: #a33e36;
+}
+
+.order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
